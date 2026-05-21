@@ -428,6 +428,7 @@ Just a few of my favorite devs to follow on Twitter:
 - [https://www.usajobs.gov](https://www.usajobs.gov/Search/?k=javascript&p=1) (government jobs)
 - https://www.diversifytech.co/job-board/
 - https://www.pocitjobs.com
+- [Hanzilla Jobs](https://jobs.hanzilla.co/categories/software-engineering/) - daily-updated Canadian student and recent-grad software engineering jobs, including internships, co-ops, new grad, junior, and entry-level roles
 - Freelance work http://superbooked.com
 - Design and front end http://dc.aiga.org/jobs/
 - Job placement service for NYC, SF, LA, and Seattle https://triplebyte.com
